@@ -1,1 +1,1 @@
-- [Accredo-Repo](accredo-repo.md) — eigenes Repo ~/__project_accredo (lu4k87/Accredo), direkt dort committen; Seite per pre-push
+- [Accredo-Repo](accredo-repo.md) — eigenes Repo ~/mk_dev/__project_accredo (lu4k87/Accredo), direkt dort committen; Seite per pre-push

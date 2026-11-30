@@ -1,10 +1,10 @@
 # Projekt-Regeln (ACCREDO)
 
-Ergänzt die gemeinsamen Regeln aller Projekte (`~/.claude/CLAUDE.md` → `~/ai_dev_workflow_global/rules/RULES.md`, gleiche Abschnittsnummern); bei Widerspruch gilt diese Datei, Sicherheit (§0) hat immer Vorrang. Angelegt am 2026-10-12 aus `~/ai_dev_workflow_global/rules/project_AGENTS.md`.
+Ergänzt die gemeinsamen Regeln aller Projekte (`~/.claude/CLAUDE.md` → `~/mk_dev/ai_dev_workflow_global/rules/RULES.md`, gleiche Abschnittsnummern); bei Widerspruch gilt diese Datei, Sicherheit (§0) hat immer Vorrang. Angelegt am 2026-10-12 aus `~/mk_dev/ai_dev_workflow_global/rules/project_AGENTS.md`.
 
 ## 0. Sicherheit
 - **Öffentliches Repo und öffentliche Seite** (lu4k87.github.io): keine echten Personendaten, keine internen Dokumente, keine Zugangsdaten; Dokumentauszüge im Prozess sind Beispieltexte.
-- Veröffentlichung läuft über den pre-push-Hook (`~/ai_dev_workflow_global/bin/pages_hook.sh`) – nie am Hook vorbei veröffentlichen.
+- Veröffentlichung läuft über den pre-push-Hook (`~/mk_dev/ai_dev_workflow_global/bin/pages_hook.sh`) – nie am Hook vorbei veröffentlichen.
 
 ## 4. Projekt-Karte
 
@@ -22,5 +22,5 @@ Ergänzt die gemeinsamen Regeln aller Projekte (`~/.claude/CLAUDE.md` → `~/ai_
 - Allgemeine Skills: Tabelle in `RULES.md` §0c; dieses Projekt hat keine eigenen Skills.
 
 ## 5. Arbeitsweise
-- **Commit + Push:** direkt in diesem Repo (`git@github.com:lu4k87/__project_accredo.git`), Skill `commit`; Liste aller Projekte: `~/ai_dev_workflow_global/config/projects.yaml`.
+- **Commit + Push:** direkt in diesem Repo (`git@github.com:lu4k87/__project_accredo.git`), Skill `commit`; Liste aller Projekte: `~/mk_dev/ai_dev_workflow_global/config/projects.yaml`.
 - **Agenten** (ohne Nachfrage erlaubt, `RULES.md` §0b): `web-test-runner` (Prüfläufe), `web-ui-verifier` (UI hell + dunkel), `code-explorer` (breite Suche), `security-reviewer` (IT-Sicherheit vor Freigabe ins Netz, Auth, Ports).
