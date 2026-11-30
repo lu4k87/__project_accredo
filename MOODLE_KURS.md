@@ -20,9 +20,9 @@ Jede Person steckt in **zwei** Gruppen: ihrem Studiengang und ihrer Rolle.
 
 ## 3. Abschnitt 0: ACCREDO-Seite eingebettet
 
-- Ressource **„Datei“**: ZIP mit `index.html` + Ordner `ACCREDO_v2/` hochladen → entpacken → `index.html` als Hauptdatei → Darstellung „Eingebettet“. Die Seite liegt dann hinter dem Moodle-Login.
+- Ressource **„Datei“**: ZIP mit `index.html` + `data.js` hochladen → entpacken → `index.html` als Hauptdatei → Darstellung „Eingebettet“. Die Seite liegt dann hinter dem Moodle-Login.
 - Je Rolle eine Ressource **„URL“** auf dieselbe Datei mit Vorauswahl, z. B. `…/index.html#sg=mi&rolle=sgl` (Studiengang + Rollenfilter), Zugriffsbeschränkung „Gruppe: sgl“.
-- Kurs-ID steht in `ACCREDO_v2/data.js` → `STORAGE.moodleCourseId` (`20445`).
+- Kurs-ID steht in `data.js` → `STORAGE.moodleCourseId` (`20445`).
 - Seite geändert → ZIP neu hochladen (die Datei in Moodle aktualisiert sich nicht von selbst).
 
 ## 4. Phasen: Abschluss = Übergabe
@@ -47,7 +47,7 @@ Verantwortliche Rolle je Phase = „R“ im RACI-Radar der Seite:
 | Phase 5 · Begutachtung | `Rolle extern` (Gutachter ohne Moodle-Konto → `Rolle qm` lädt hoch) | Phase 4 abgeschlossen |
 | Phase 6 · Antrag & Entscheidung | `Rolle qm` | Phase 5 abgeschlossen |
 
-Gruppen nicht von Hand anlegen: Teilnehmer/innen → Gruppen → **Gruppen importieren** mit `gruppen_import.csv` (12 Studiengänge + 6 Rollen, Gruppierungen inklusive; Datei erzeugt Claude aus `ACCREDO_v2/data.js`). Personen kommen erst später in die Gruppen – Namen nur in Moodle, nie hier im Repo.
+Gruppen nicht von Hand anlegen: Teilnehmer/innen → Gruppen → **Gruppen importieren** mit `gruppen_import.csv` (12 Studiengänge + 6 Rollen, Gruppierungen inklusive; Datei erzeugt Claude aus `data.js`). Personen kommen erst später in die Gruppen – Namen nur in Moodle, nie hier im Repo.
 
 ## 5. Status für alle sichtbar
 

@@ -1,4 +1,4 @@
-/* ACCREDO · gemeinsame Daten der Hauptseite (index.html) und von ACCREDO_v2
+/* ACCREDO · Daten der Seite (index.html): Ablage, Studiengänge, Phasenordner, Dokumenttexte
    Klassisches Script (kein Modul): läuft auch per file:// ohne Server. Vor dem Seiten-Script laden.
    Alle Personen, Status, Termine und Aktenzeichen sind Beispieldaten. */
 'use strict';
