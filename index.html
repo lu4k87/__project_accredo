@@ -416,14 +416,24 @@
       overflow: hidden;
     }
 
+    /* Kennzahl-Karte: Zahl links, Bezeichnung + Unterzeile rechts daneben (flach);
+       zu schmal für beides → Text rutscht unter die Zahl (flex-wrap) */
     .kpi-card {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 16px;
       background: var(--bg-surface);
-      padding: 20px 24px;
+      padding: 16px 20px;
       transition: background-color var(--t-base) var(--ease-out);
     }
 
     .kpi-card:hover {
       background: var(--bg-surface-elevated);
+    }
+
+    .kpi-text {
+      min-width: 0;
     }
 
     .kpi-label {
@@ -432,15 +442,18 @@
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      margin-bottom: 4px;
     }
 
     .kpi-value {
+      flex: none;
+      min-width: 2ch; /* einstellige Zahl so breit wie zweistellige → Bezeichnungen fluchten */
       font-size: 28px;
+      line-height: 1.1;
       font-weight: 650;
       color: var(--text-main);
       letter-spacing: -0.02em;
       font-variant-numeric: tabular-nums;
+      white-space: nowrap;
     }
 
     .kpi-sub {
@@ -1879,6 +1892,10 @@
         top: 0;
         margin-bottom: 24px;
       }
+
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
     }
 
     @media (max-width: 860px) {
@@ -1889,9 +1906,6 @@
       .nav-tab-btn {
         flex: 1;
         justify-content: center;
-      }
-      .kpi-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
@@ -2060,24 +2074,32 @@
 
     <div class="kpi-grid">
       <div class="kpi-card">
-        <div class="kpi-label">Phasen</div>
         <div class="kpi-value">6</div>
-        <div class="kpi-sub">Okt 2026 – Okt 2027</div>
+        <div class="kpi-text">
+          <div class="kpi-label">Phasen</div>
+          <div class="kpi-sub">Okt 2026 – Okt 2027</div>
+        </div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Übergabedokumente</div>
         <div class="kpi-value">14</div>
-        <div class="kpi-sub">PDF, je Phase 2–3</div>
+        <div class="kpi-text">
+          <div class="kpi-label">Übergabedokumente</div>
+          <div class="kpi-sub">PDF, je Phase 2–3</div>
+        </div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Studiengänge</div>
         <div class="kpi-value">12</div>
-        <div class="kpi-sub">8 Bachelor · 4 Master</div>
+        <div class="kpi-text">
+          <div class="kpi-label">Studiengänge</div>
+          <div class="kpi-sub">8 Bachelor · 4 Master</div>
+        </div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Geltungsdauer</div>
         <div class="kpi-value">8 Jahre</div>
-        <div class="kpi-sub">§ 26 StudakVO NRW</div>
+        <div class="kpi-text">
+          <div class="kpi-label">Geltungsdauer</div>
+          <div class="kpi-sub">§ 26 StudakVO NRW</div>
+        </div>
       </div>
     </div>
 
