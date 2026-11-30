@@ -71,6 +71,19 @@ Hält Punkt 2 nicht (Abschluss nur bei der abgebenden Person), statt Gruppenabga
 - Tabelle statt Flex, weil Moodle Flex-Styles aus der Beschreibung filtert; „Beschreibung auf Kursseite anzeigen“ bleibt an.
 - Stand 2026-11-30: in Kurs 20445 für Phase 1–6 eingebaut (Bild in Moodles Dateiablage der Aufgabe, dekorativ, 72 × 96).
 
+## 6. Ablauf-Grafik in „ACCREDO-Leitfaden“
+
+- Bild `moodle/ablauf.png` (4800 × 2266 px = doppelt scharf, Quelle `moodle/ablauf.html`, Befehl in `README.md`).
+- In der Aktivität „ACCREDO-Leitfaden“ → Beschreibung: unter den bisherigen Satz Bild einfügen (TinyMCE lädt es in die Dateiablage der Aktivität), dann im Quelltext so setzen:
+
+```html
+<p><a href="@@BILD@@" target="_blank"><img src="@@BILD@@" class="img-fluid" width="1600" height="755"
+  alt="Ablauf der Reakkreditierung in 6 Phasen über 13 Monate: 1 Initiierung, 2 Curriculum und Prüfungsordnung, 3 Rechtsprüfung und Fakultätsrat, 4 Selbstbericht, 5 Begutachtung, 6 Antrag und Entscheidung – akkreditiert bis 30.09.2035"></a></p>
+```
+
+- `@@BILD@@` = Adresse, die Moodle nach dem Hochladen einsetzt; Größe: angezeigt 1600 px breit, in schmaleren Fenstern kleiner (`img-fluid`), Klick öffnet die volle Größe.
+- Alt-Text bleibt (Grafik trägt Inhalt, nicht dekorativ); „Beschreibung auf Kursseite anzeigen“ bleibt an.
+
 ## Grenzen
 
 - Kein Echtzeit-Update der offenen Seite und keine Statusanzeige *in* der ACCREDO-Seite selbst; dafür bräuchte es eine Web-App mit Server (LTI 1.3) – bewusst nicht gewählt.
