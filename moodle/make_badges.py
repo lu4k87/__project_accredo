@@ -15,11 +15,11 @@ SCALE = 3  # PNG-Auflösung: 72×96 → 216×288 px, scharf auf HiDPI-Bildschirm
 # Farben = Tokens der Projektseite (index.html: --accent, --accent-soft, --accent-soft-border)
 ACCENT, SOFT, SOFT_BORDER, ICON = "#1f5fd1", "#e6eefc", "#bfd2f6", "#1a4aa6"
 
-# Titel wie PHASES in ACCREDO_v2/app.js; Icons im 24er-Raster, Strich 1.8 (wie ARROW in app.js)
+# Titel wie Phasen-Tabelle in MOODLE_KURS.md; Icons im 24er-Raster, Strich 1.8 (Linien-Icons wie auf der Projektseite)
 PHASES = {
     1: ("Initiierung", '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20.5 20.5"/>'),
     2: ("Curriculum & PO", '<path d="M3.5 5.5c2.8-1.2 5.8-1 8.5.6 2.7-1.6 5.7-1.8 8.5-.6v13.6c-2.8-1.2-5.8-1-8.5.6-2.7-1.6-5.7-1.8-8.5-.6Z"/><path d="M12 6.1v13.6"/>'),
-    3: ("Recht & Beschluss", '<path d="M12 3.5v16.5M7.5 20h9M4.5 7h15"/><path d="M4.5 7 2 13h5Z"/><path d="M19.5 7 17 13h5Z"/><path d="M2 13a2.5 2.5 0 0 0 5 0M17 13a2.5 2.5 0 0 0 5 0"/>'),
+    3: ("Recht & Gremien", '<path d="M12 3.5v16.5M7.5 20h9M4.5 7h15"/><path d="M4.5 7 2 13h5Z"/><path d="M19.5 7 17 13h5Z"/><path d="M2 13a2.5 2.5 0 0 0 5 0M17 13a2.5 2.5 0 0 0 5 0"/>'),
     4: ("Selbstbericht", '<path d="M6 3h8l4 4v14H6Z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>'),
     5: ("Begutachtung", '<circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.6"/><path d="M15.6 14.4A4.6 4.6 0 0 1 21.5 19"/>'),
     6: ("Antrag & Entscheidung", '<circle cx="12" cy="9" r="5.5"/><path d="M9.8 9.2l1.5 1.5 3-3"/><path d="M8.6 13.4 7.2 21 12 18.6 16.8 21l-1.4-7.6"/>'),

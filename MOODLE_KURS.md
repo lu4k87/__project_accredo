@@ -64,6 +64,12 @@ Gruppen nicht von Hand anlegen: Teilnehmer/innen → Gruppen → **Gruppen impor
 
 Hält Punkt 2 nicht (Abschluss nur bei der abgebenden Person), statt Gruppenabgabe die Phase per **manueller Abschluss-Freigabe durch QM** steuern (Kursabschluss → „Abschluss durch Rolle“).
 
+## 5. Phasen-Badges (Bild links neben der Beschreibung)
+
+- Bilder `moodle/badges/phase-1.png` … `phase-6.png` (72 × 96 px, Quelle: `python3 moodle/make_badges.py`).
+- In der Aufgabe → Beschreibung → Quelltext: Vorlage aus `moodle/demo.html` (Abschnitt „Vorlage“) einfügen, bisherigen Inhalt rechts einsetzen, Bild hochladen, „Bild ist nur dekorativ“.
+- Tabelle statt Flex, weil Moodle Flex-Styles aus der Beschreibung filtert; „Beschreibung auf Kursseite anzeigen“ bleibt an.
+
 ## Grenzen
 
 - Kein Echtzeit-Update der offenen Seite und keine Statusanzeige *in* der ACCREDO-Seite selbst; dafür bräuchte es eine Web-App mit Server (LTI 1.3) – bewusst nicht gewählt.
