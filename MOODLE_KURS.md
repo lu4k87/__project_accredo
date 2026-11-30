@@ -78,11 +78,11 @@ Hält Punkt 2 nicht (Abschluss nur bei der abgebenden Person), statt Gruppenabga
 
 ```html
 <p><a href="@@BILD@@" target="_blank"><img src="@@BILD@@" class="img-fluid" width="1600" height="755"
-  alt="Ablauf der Reakkreditierung in 6 Phasen über 13 Monate: 1 Initiierung, 2 Curriculum und Prüfungsordnung, 3 Rechtsprüfung und Fakultätsrat, 4 Selbstbericht, 5 Begutachtung, 6 Antrag und Entscheidung – akkreditiert bis 30.09.2035"></a></p>
+  alt="Ablauf der Reakkreditierung: 6 Phasen in 13 Monaten, von der Initiierung bis zur Akkreditierung bis 30.09.2035"></a></p>
 ```
 
 - `@@BILD@@` = Adresse, die Moodle nach dem Hochladen einsetzt; Größe: angezeigt 1600 px breit, in schmaleren Fenstern kleiner (`img-fluid`), Klick öffnet die volle Größe.
-- Alt-Text bleibt (Grafik trägt Inhalt, nicht dekorativ); „Beschreibung auf Kursseite anzeigen“ bleibt an.
+- Alt-Text bleibt (Grafik trägt Inhalt, nicht dekorativ; Moodle erlaubt max. 125 Zeichen); „Beschreibung auf Kursseite anzeigen“ bleibt an.
 
 ## Grenzen
 
