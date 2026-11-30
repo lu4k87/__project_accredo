@@ -1,1 +1,2 @@
 - [Accredo-Repo](accredo-repo.md) — eigenes Repo ~/mk_dev/__project_accredo (lu4k87/Accredo), direkt dort committen; Seite per pre-push
+- [Ziele ACCREDO](project-goals-accredo.md) — echter Einsatz + vorzeigbar, Kurs 20445 bleibt, Vorrang Testlauf, Abnahme = Testlauf bestanden
