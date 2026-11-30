@@ -69,6 +69,7 @@ Hält Punkt 2 nicht (Abschluss nur bei der abgebenden Person), statt Gruppenabga
 - Bilder `moodle/badges/phase-1.png` … `phase-6.png` (72 × 96 px, Quelle: `python3 moodle/make_badges.py`).
 - In der Aufgabe → Beschreibung → Quelltext: Vorlage aus `moodle/demo.html` (Abschnitt „Vorlage“) einfügen, bisherigen Inhalt rechts einsetzen, Bild hochladen, „Bild ist nur dekorativ“.
 - Tabelle statt Flex, weil Moodle Flex-Styles aus der Beschreibung filtert; „Beschreibung auf Kursseite anzeigen“ bleibt an.
+- Stand 2026-11-30: in Kurs 20445 für Phase 1–6 eingebaut (Bild in Moodles Dateiablage der Aufgabe, dekorativ, 72 × 96).
 
 ## Grenzen
 
