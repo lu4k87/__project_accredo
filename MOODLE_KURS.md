@@ -36,7 +36,18 @@ Je Phase eine **Aufgabe** (Übergabedokument als PDF hochladen):
 | Zugriffsbeschränkung | Aktivitätsabschluss der Vorphase **und** Gruppe der verantwortlichen Rolle, „ausgegraut anzeigen“ | Reihenfolge + nur die zuständige Rolle gibt ab |
 | Mitteilungen | „Bewerter/innen benachrichtigen“ an | Freigebende werden sofort benachrichtigt |
 
-Verantwortliche Rolle je Phase = „R“ im RACI-Radar der Seite.
+Verantwortliche Rolle je Phase = „R“ im RACI-Radar der Seite:
+
+| Aufgabe (Name in Moodle) | gibt ab (Gruppe) | Voraussetzung |
+|---|---|---|
+| Phase 1 · Initiierung | `Rolle qm` | – |
+| Phase 2 · Curriculum & PO | `Rolle sgl` | Phase 1 abgeschlossen |
+| Phase 3 · Recht & Gremien | `Rolle recht` | Phase 2 abgeschlossen |
+| Phase 4 · Selbstbericht | `Rolle qm` | Phase 3 abgeschlossen |
+| Phase 5 · Begutachtung | `Rolle extern` (Gutachter ohne Moodle-Konto → `Rolle qm` lädt hoch) | Phase 4 abgeschlossen |
+| Phase 6 · Antrag & Entscheidung | `Rolle qm` | Phase 5 abgeschlossen |
+
+Gruppen nicht von Hand anlegen: Teilnehmer/innen → Gruppen → **Gruppen importieren** mit `gruppen_import.csv` (12 Studiengänge + 6 Rollen, Gruppierungen inklusive; Datei erzeugt Claude aus `ACCREDO_v2/data.js`). Personen kommen erst später in die Gruppen – Namen nur in Moodle, nie hier im Repo.
 
 ## 5. Status für alle sichtbar
 
