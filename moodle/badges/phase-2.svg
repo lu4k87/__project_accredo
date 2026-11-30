@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 96" width="72" height="96" role="img" aria-label="Phase 2 · Curriculum &amp; PO">
+  <rect x="0.5" y="0.5" width="71" height="95" rx="12" fill="#e6eefc" stroke="#bfd2f6"/>
+  <path d="M12 0.5h48a11.5 11.5 0 0 1 11.5 11.5v44H0.5V12A11.5 11.5 0 0 1 12 0.5Z" fill="#1f5fd1"/>
+  <text x="36" y="19" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="#ffffff">PHASE</text>
+  <text x="36" y="49" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">2</text>
+  <g transform="translate(24 64)" fill="none" stroke="#1a4aa6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.5c2.8-1.2 5.8-1 8.5.6 2.7-1.6 5.7-1.8 8.5-.6v13.6c-2.8-1.2-5.8-1-8.5.6-2.7-1.6-5.7-1.8-8.5-.6Z"/><path d="M12 6.1v13.6"/></g>
+</svg>

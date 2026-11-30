@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moodle-Kurs ACCREDO · Phasen-Badges (Demo)</title>
+<style>
+  /* Nachbau der Moodle-Kursseite (Theme Boost): nur zum Ansehen. In Moodle selbst zählt allein die Vorlage. */
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff; --text: #1d2125; --line: #dee2e6; --link: #0f6cbf;
+    --lock-bg: #e9ecef; --code-bg: #f5f8fd; --code-line: #dbe3f0; --mod: #e0156b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16191d; --text: #e9ecef; --line: #3a4048; --link: #8cc4ff;
+      --lock-bg: #2a2f35; --code-bg: #1e232a; --code-line: #3a4048; --mod: #ff5c9d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.5 Roboto, "Segoe UI", Arial, sans-serif; }
+  main { max-inline-size: 960px; margin-inline: auto; padding: 32px 16px 64px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; text-wrap: balance; }
+  h2 { font-size: 22px; line-height: 1.25; margin: 48px 0 16px; }
+  .intro { margin: 0 0 32px; max-inline-size: 68ch; }
+  .activity { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 0 16px;
+    padding: 24px 0; border-top: 1px solid var(--line); }
+  .activity:last-of-type { border-bottom: 1px solid var(--line); }
+  .mod-icon { inline-size: 40px; block-size: 40px; color: var(--mod); }
+  .mod-title { font-size: 20px; line-height: 1.25; min-block-size: 52px; display: flex; align-items: center;
+    color: var(--link); margin: 0; text-wrap: balance;
+    padding-bottom: 12px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+  .desc { grid-column: 2; padding-top: 16px; }
+  .desc p { margin: 0 0 12px; }
+  .desc summary { font-weight: 700; cursor: pointer; }
+  .desc details > p { margin: 8px 0 0; max-inline-size: 68ch; }
+  .lock { grid-column: 2; margin-top: 12px; padding: 8px 16px; border-radius: 20px;
+    background: var(--lock-bg); display: flex; gap: 12px; align-items: center; }
+  .lock svg { flex: none; inline-size: 18px; block-size: 18px; }
+  pre { background: var(--code-bg); border: 1px solid var(--code-line); border-radius: 8px;
+    padding: 16px; overflow-x: auto; font: 13px/1.5 ui-monospace, "Roboto Mono", monospace; }
+  ol { max-inline-size: 68ch; padding-left: 20px; }
+  ol li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Moodle-Kurs „ACCREDO“ · Phasen-Badges</h1>
+  <p class="intro">So sehen die Phasen im Kurs mit Badge links aus. Das Badge ist so hoch wie die Beschreibung im zugeklappten Zustand. Klappst du „Details anzeigen“ auf, bleibt es oben stehen.</p>
+
+  <div id="list"></div>
+
+  <h2>Vorlage für die Beschreibung</h2>
+  <ol>
+    <li>Aktivität bearbeiten → Feld <b>Beschreibung</b> → im Editor <b>Quelltext</b> (Symbol <code>&lt;/&gt;</code>) öffnen.</li>
+    <li>Den bisherigen Inhalt ausschneiden, die Vorlage einfügen und den Inhalt an der markierten Stelle wieder einsetzen.</li>
+    <li>Zurück in die normale Ansicht → Platzhalter-Bild anklicken → <b>Bild</b> → <code>phase-&lt;n&gt;.png</code> hochladen → „Bild ist nur dekorativ“ ankreuzen (der Titel daneben nennt die Phase schon) → Größe 72 × 96.</li>
+    <li>„Beschreibung auf Kursseite anzeigen“ angehakt lassen → Speichern.</li>
+  </ol>
+  <pre id="snippet"></pre>
+</main>
+
+<script>
+  // Daten wie PHASES in ../ACCREDO_v2/app.js (Demo, nicht synchronisiert)
+  const PHASES = [
+    [1, 'Initiierung', '1–2', 'Bestandsaufnahme des Studiengangs', 'DOC-01, DOC-02', 'Auswertung der Studierendenbefragungen, Verbleibsstudien und Workload-Erhebungen. Festlegung des Zeitplans und Einberufung der Curriculums-AG des Studiengangs, die die neue Prüfungsordnung vorbereitet.'],
+    [2, 'Curriculum & PO', '3–5', 'Curriculum und Prüfungsordnung überarbeiten', 'DOC-03, DOC-04, DOC-05', 'Neuer Studienverlaufsplan, überarbeitetes Modulhandbuch und Neufassung der studiengangsspezifischen Prüfungsordnung (PO).'],
+    [3, 'Recht & Beschluss', '6–7', 'Rechtsprüfung und Beschluss im Fakultätsrat', 'DOC-06, DOC-07, DOC-08', 'Das Justitiariat prüft den Entwurf für das Präsidium. Der Fachschaftsrat nimmt Stellung, danach beschließt der Fakultätsrat die Prüfungsordnung.'],
+    [4, 'Selbstbericht', '8–9', 'Selbstbericht und Anlagen erstellen', 'DOC-09, DOC-10', 'Selbstbericht nach den Kriterien der StudakVO NRW, unter Beteiligung der Studierendenvertretung.'],
+    [5, 'Begutachtung', '10–11', 'Begutachtung durch das Gutachtergremium', 'DOC-11, DOC-12', 'Die Agentur erstellt den Akkreditierungsbericht aus Prüfbericht und Gutachten.'],
+    [6, 'Antrag & Entscheidung', '12–13', 'Antrag beim Akkreditierungsrat und Entscheidung', 'DOC-13, DOC-14', 'Antrag in ELIAS. Der Akkreditierungsrat entscheidet und vergibt sein Siegel.']
+  ];
+  const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const ICON = '<svg class="mod-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4.5 4.5v14.5h-12.5Z"/><path d="M14 2.5V7h4.5M12 18v-7M9 14l3-3 3 3"/></svg>';
+  const LOCK = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1.5v12h-13V10Zm2.5 0h5V7a2.5 2.5 0 0 0-5 0Z"/></svg>';
+
+  // Genau dieses Markup kommt in Moodle in die Beschreibung (Tabelle, weil Moodle Flex-Layouts herausfiltert).
+  const descHtml = (n, content) =>
+`<table style="border-collapse: collapse; border: 0;">
+  <tbody>
+    <tr>
+      <td style="width: 88px; padding: 0 16px 0 0; vertical-align: top; border: 0;">
+        <img src="badges/phase-${n}.png" alt="" width="72" height="96">
+      </td>
+      <td style="padding: 0; vertical-align: top; border: 0;">
+${content}
+      </td>
+    </tr>
+  </tbody>
+</table>`;
+
+  const content = ([n, , months, sub, docs, details]) =>
+`        <p><b>Monat ${months}</b> · ${esc(sub)}</p>
+        <p><b>Abgabe:</b> ${docs}${n === 1 ? ' · <b>gibt ab:</b> Rolle qm' : ''}</p>
+        <details><summary>Details anzeigen</summary><p>${esc(details)}</p></details>`;
+
+  document.getElementById('list').innerHTML = PHASES.map(p => `
+    <section class="activity" aria-label="Phase ${p[0]}">
+      ${ICON}
+      <h3 class="mod-title"><a href="#" style="color: inherit">Phase ${p[0]} · ${esc(p[1])}</a></h3>
+      <div class="desc">${descHtml(p[0], content(p))}</div>
+      ${p[0] === 1 ? `<div class="lock">${LOCK}<span>Nicht verfügbar, außer: Sie sind in <b>Rolle qm · Qualitätsmanagement</b></span></div>` : ''}
+    </section>`).join('');
+
+  document.getElementById('snippet').textContent =
+    descHtml(1, '        <!-- hier der bisherige Inhalt: Monat …, Abgabe …, Details anzeigen … -->')
+      .replace('badges/phase-1.png', 'phase-1.png');
+</script>
+</body>
+</html>
