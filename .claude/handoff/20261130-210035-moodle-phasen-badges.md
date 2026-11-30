@@ -1,4 +1,5 @@
 [Claude] [Moodle] Phasen-Badges per Chrome in Kurs 20445 einbauen
+übernommen von mk-dev-b4 am 2026-11-30 21:01
 Rückmeldung an: mk-dev-a7
 Kontext: Badges für Phase 1–6 liegen fertig im Repo __project_accredo
   (Commits c125f91 + 161b46a): moodle/badges/phase-1.png … phase-6.png
