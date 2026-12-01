@@ -83,7 +83,7 @@ Hält Punkt 2 nicht (Abschluss nur bei der abgebenden Person), statt Gruppenabga
 
 - `@@BILD@@` = Adresse, die Moodle nach dem Hochladen einsetzt; Größe: angezeigt 1600 px breit, in schmaleren Fenstern kleiner (`img-fluid`), Klick öffnet die volle Größe.
 - Alt-Text bleibt (Grafik trägt Inhalt, nicht dekorativ; Moodle erlaubt max. 125 Zeichen); „Beschreibung auf Kursseite anzeigen“ bleibt an.
-- Stand 2026-11-30: in Kurs 20445 eingebaut (Aktivität „ACCREDO-Leitfaden“, id 588750; Bild in der Dateiablage der Aktivität).
+- Stand 2026-12-01: in Kurs 20445 eingebaut (Aktivität „ACCREDO-Leitfaden“, id 588750; Bild `ablauf-v2.png` in der Dateiablage der Aktivität, altes `ablauf.png` gelöscht). Neue Fassung immer unter neuem Dateinamen hochladen, sonst zeigen Browser das alte Bild aus dem Cache.
 
 ## Grenzen
 
