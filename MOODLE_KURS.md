@@ -73,11 +73,11 @@ Hält Punkt 2 nicht (Abschluss nur bei der abgebenden Person), statt Gruppenabga
 
 ## 6. Ablauf-Grafik in „ACCREDO-Leitfaden“
 
-- Bild `moodle/ablauf.png` (4800 × 2588 px = doppelt scharf, Quelle `moodle/ablauf.html`, Befehl in `README.md`).
+- Bild `moodle/ablauf.png` (4800 × 2546 px = doppelt scharf, Quelle `moodle/ablauf.html`, Befehl in `README.md`).
 - In der Aktivität „ACCREDO-Leitfaden“ → Beschreibung: unter den bisherigen Satz Bild einfügen (TinyMCE lädt es in die Dateiablage der Aktivität), dann im Quelltext so setzen:
 
 ```html
-<p><a href="@@BILD@@" target="_blank"><img src="@@BILD@@" class="img-fluid" width="1600" height="863"
+<p><a href="@@BILD@@" target="_blank"><img src="@@BILD@@" class="img-fluid" width="1600" height="849"
   alt="Ablauf der Reakkreditierung: 6 Phasen von der Initiierung bis zur Akkreditierung"></a></p>
 ```
 
