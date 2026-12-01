@@ -77,13 +77,13 @@ Hält Punkt 2 nicht (Abschluss nur bei der abgebenden Person), statt Gruppenabga
 - In der Aktivität „ACCREDO-Leitfaden“ → Beschreibung: unter den bisherigen Satz Bild einfügen (TinyMCE lädt es in die Dateiablage der Aktivität), dann im Quelltext so setzen:
 
 ```html
-<p><a href="@@BILD@@" target="_blank"><img src="@@BILD@@" class="img-fluid" width="1600" height="849"
+<p><a href="@@BILD@@" target="_blank"><img src="@@BILD@@" class="img-fluid" width="1600" height="848"
   alt="Ablauf der Reakkreditierung: 6 Phasen von der Initiierung bis zur Akkreditierung"></a></p>
 ```
 
 - `@@BILD@@` = Adresse, die Moodle nach dem Hochladen einsetzt; Größe: angezeigt 1600 px breit, in schmaleren Fenstern kleiner (`img-fluid`), Klick öffnet die volle Größe.
 - Alt-Text bleibt (Grafik trägt Inhalt, nicht dekorativ; Moodle erlaubt max. 125 Zeichen); „Beschreibung auf Kursseite anzeigen“ bleibt an.
-- Stand 2026-12-01: in Kurs 20445 eingebaut (Aktivität „ACCREDO-Leitfaden“, id 588750; Bild `ablauf-v4.png` = `moodle/ablauf.png` (Titel „Sechs Phasen bis zur Re-/Akkreditierung“, „PHASE“ größer), 1600 × 849, in der Dateiablage der Aktivität; ältere Fassungen gelöscht). Neue Fassung immer unter neuem Dateinamen hochladen, sonst zeigen Browser das alte Bild aus dem Cache.
+- Stand 2026-12-01: in Kurs 20445 eingebaut (Aktivität „ACCREDO-Leitfaden“, id 588750; Bild `ablauf-v5.png` = `moodle/ablauf.png` (Titel „Sechs Phasen bis zur Re-/Akkreditierung“, „PHASE“ größer, R/A und Namen unter „Wer“ größer), 1600 × 848, in der Dateiablage der Aktivität; ältere Fassungen gelöscht). Neue Fassung immer unter neuem Dateinamen hochladen, sonst zeigen Browser das alte Bild aus dem Cache.
 
 ## Grenzen
 
