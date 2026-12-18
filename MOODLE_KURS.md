@@ -73,7 +73,7 @@ Hält Punkt 2 nicht (Abschluss nur bei der abgebenden Person), statt Gruppenabga
 
 ## 6. Ablauf-Grafik in „ACCREDO-Leitfaden“
 
-- Bild `moodle/ablauf.png` (4800 × 2546 px = doppelt scharf, Quelle `moodle/ablauf.html`, Befehl in `README.md`).
+- Bild `moodle/ablauf.svg` (Vektor, scharf bei jeder Zoomstufe; Quelle `moodle/ablauf.html`, Befehl in `README.md`). Moodle nimmt SVG wie PNG an (Dateityp „Bild“); `moodle/ablauf.png` nur noch für Folien/Druck.
 - In der Aktivität „ACCREDO-Leitfaden“ → Beschreibung: unter den bisherigen Satz Bild einfügen (TinyMCE lädt es in die Dateiablage der Aktivität), dann im Quelltext so setzen:
 
 ```html
@@ -83,7 +83,7 @@ Hält Punkt 2 nicht (Abschluss nur bei der abgebenden Person), statt Gruppenabga
 
 - `@@BILD@@` = Adresse, die Moodle nach dem Hochladen einsetzt; Größe: angezeigt 1600 px breit, in schmaleren Fenstern kleiner (`img-fluid`), Klick öffnet die volle Größe.
 - Alt-Text bleibt (Grafik trägt Inhalt, nicht dekorativ; Moodle erlaubt max. 125 Zeichen); „Beschreibung auf Kursseite anzeigen“ bleibt an.
-- Stand 2026-12-01: in Kurs 20445 eingebaut (Aktivität „ACCREDO-Leitfaden“, id 588750; Bild `ablauf-v5.png` = `moodle/ablauf.png` (Titel „Sechs Phasen bis zur Re-/Akkreditierung“, „PHASE“ größer, R/A und Namen unter „Wer“ größer), 1600 × 848, in der Dateiablage der Aktivität; ältere Fassungen gelöscht). Neue Fassung immer unter neuem Dateinamen hochladen, sonst zeigen Browser das alte Bild aus dem Cache.
+- Stand 2026-12-01: in Kurs 20445 eingebaut (Aktivität „ACCREDO-Leitfaden“, id 588750; Bild `ablauf-v5.png` = `moodle/ablauf.png` (Titel „Sechs Phasen bis zur Re-/Akkreditierung“, „PHASE“ größer, R/A und Namen unter „Wer“ größer), 1600 × 848, in der Dateiablage der Aktivität; ältere Fassungen gelöscht). Ab 2026-12-18 SVG statt PNG (PNG wirkte in Moodle pixelig): als `ablauf-v6.svg` hochladen, `ablauf-v5.png` danach löschen. Neue Fassung immer unter neuem Dateinamen hochladen, sonst zeigen Browser das alte Bild aus dem Cache.
 
 ## Grenzen
 
