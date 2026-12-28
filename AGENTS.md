@@ -15,7 +15,7 @@ Ergänzt die gemeinsamen Regeln aller Projekte (`~/.claude/CLAUDE.md` → `~/mk_
 | `README.md` | Funktionen + Ablageorte (Moodle-Kurs „ACCREDO“) |
 
 ## 5. Arbeitsweise (Ergänzung)
-- **Prüfungen (Definition of Done):** `index.html` direkt im Browser öffnen; hell + dunkel, 360 und 1280 px, Konsole ohne Fehler; Bewegung sanft (Skill `soft-motion`), `prefers-reduced-motion` zeigt den Endzustand.
+- **Prüfungen (Definition of Done):** `index.html` direkt im Browser öffnen; hell + dunkel, 21:9 + 16:9 (Handy/Tablet erst am Zwischenstand, `RULES.md` §3), Konsole ohne Fehler; Bewegung sanft (Skill `soft-motion`), `prefers-reduced-motion` zeigt den Endzustand.
 - **Texte:** Hochschul-Begriffe (SPO, Studiengänge, Gremien) exakt wie in der Seite; neue Texte DE, Zahlen und Namen nur aus belegten Quellen.
 
 ## 0c. Skill-Finder
